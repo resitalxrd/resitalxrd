@@ -33,6 +33,11 @@ src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Discord.s
 
 <h2></h2>
 
+### Developer Status
+[![Discord Presence](https://lanyard.cnrad.dev/api/1039201971699204136?showDisplayName=true&hideBadges=true)](https://discord.com/users/1039201971699204136)
+
+<h2></h2>
+
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
 
 </div>
